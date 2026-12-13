@@ -1,8 +1,4 @@
 {
-  "PublicAccessBlockConfiguration": {
-    "BlockPublicAcls": false,
-    "IgnorePublicAcls": true,
-    "BlockPublicPolicy": true,
-    "RestrictPublicBuckets": true
-  }
+  "resource_type": "aws_s3_bucket",
+  "acl": "public-read"
 }
